@@ -1414,7 +1414,7 @@
     "PROMO_CODE_SUCESS": "successfully applied.",
     "PAYMENT_FAIL_TITLE": "We couldn’t take your payment",
     "PAYMENT_FAIL_DESCRIPTION": "Something went wrong and your payment hasn’t gone through. You haven’t been charged. Please try again in a moment.",
-    "PAYMENT_FAIL_BUTTON": "Try again",
+    "PAYMENT_FAIL_BUTTON": "Close",
     "EDIT_ORDER_NEW_CAR_TITLE": "New car required",
     "EDIT_ORDER_INSURANCE_TITLE": "You do not meet our insurance requirements",
     "EDIT_ORDER_INSURANCE_DESCRIPTION_BEFORE_LINK": "Unfortunately, you do not meet our criteria for renting this car. Please see ",
